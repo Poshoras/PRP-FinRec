@@ -1,0 +1,14 @@
+Recorded RJob environment (2026-12-16):
+Python 3.12.3
+NVIDIA H200
+torch 2.10.0+cu129
+transformers 4.53.1
+peft 0.16.0
+trl 0.19.1
+datasets 3.1.0
+accelerate 1.13.0
+bitsandbytes 0.46.1
+ijson 3.5.0
+numpy 1.26.4
+
+CPU score reproduction needs only the Python standard library.

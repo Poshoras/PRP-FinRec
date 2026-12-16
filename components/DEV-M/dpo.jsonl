@@ -1,0 +1,400 @@
+{"instance_id": "2022-06-02#000018", "recommendations": ["GRS393503008", "100974271034"], "elapsed_seconds": 6.31415331736207, "error": null}
+{"instance_id": "2022-06-02#000037", "recommendations": ["GRS323003012", "GRS014003032", "CY0109232112"], "elapsed_seconds": 1.0847713202238083, "error": null}
+{"instance_id": "2022-06-02#000078", "recommendations": ["GRS003003035", "GRS393503008", "GRS015003007"], "elapsed_seconds": 1.0467689987272024, "error": null}
+{"instance_id": "2022-06-02#000139", "recommendations": ["GRF000036001"], "elapsed_seconds": 1.1869389116764069, "error": null}
+{"instance_id": "2022-06-02#000200", "recommendations": ["GRS003003035", "GRS245213004", "GRS015003007"], "elapsed_seconds": 1.050541765987873, "error": null}
+{"instance_id": "2022-06-02#000296", "recommendations": ["GRS419003009", "GRS384003000", "GRS434003000"], "elapsed_seconds": 1.1718654446303844, "error": null}
+{"instance_id": "2022-06-02#000331", "recommendations": ["GRS191213008"], "elapsed_seconds": 1.0366304721683264, "error": null}
+{"instance_id": "2022-06-02#000430", "recommendations": ["GRS003003035", "GRS015003007"], "elapsed_seconds": 0.9990857727825642, "error": null}
+{"instance_id": "2022-06-02#000470", "recommendations": [], "elapsed_seconds": 8.612871170043945e-06, "error": null}
+{"instance_id": "2022-06-02#000482", "recommendations": ["GRS001003037", "GRS314003005", "GRS323003012"], "elapsed_seconds": 1.041498551145196, "error": null}
+{"instance_id": "2022-06-02#000491", "recommendations": ["GRS045003001", "GRS084003011", "GRS433003019"], "elapsed_seconds": 1.0393834114074707, "error": null}
+{"instance_id": "2022-06-02#000495", "recommendations": ["GRS015003007", "GRS003003035"], "elapsed_seconds": 1.0540552996098995, "error": null}
+{"instance_id": "2022-06-02#000531", "recommendations": ["GRS003003035", "GRS323003012", "GRS015003007"], "elapsed_seconds": 1.06984325312078, "error": null}
+{"instance_id": "2022-06-02#000558", "recommendations": ["GRS282183003", "GRS393503008", "GRS518003009"], "elapsed_seconds": 1.0576853230595589, "error": null}
+{"instance_id": "2022-06-02#000565", "recommendations": ["GRS003003035", "GRS015003007", "GRS191213008"], "elapsed_seconds": 1.0459933448582888, "error": null}
+{"instance_id": "2022-06-02#000572", "recommendations": ["GRS070003009", "GRS014003032", "GRS314003005"], "elapsed_seconds": 1.0541577618569136, "error": null}
+{"instance_id": "2022-06-02#000717", "recommendations": ["GRS393503008", "GRS260333000", "GRS419003009"], "elapsed_seconds": 1.0481939651072025, "error": null}
+{"instance_id": "2022-06-02#000732", "recommendations": ["GRS015003007", "GRS393503008", "GRS494003007"], "elapsed_seconds": 1.0451718475669622, "error": null}
+{"instance_id": "2022-06-02#000796", "recommendations": ["GRS213213002", "GRS015003007", "GRS003003035"], "elapsed_seconds": 1.0445862654596567, "error": null}
+{"instance_id": "2022-06-02#000846", "recommendations": ["GRS003003035", "GRS323003012", "GRS015003007"], "elapsed_seconds": 1.0457829665392637, "error": null}
+{"instance_id": "2022-06-02#000873", "recommendations": ["GRS496003005", "GRS393503008", "GRS260333000"], "elapsed_seconds": 1.070702126249671, "error": null}
+{"instance_id": "2022-06-02#001079", "recommendations": ["GRS337003008", "GRS314003005", "GRS445003007"], "elapsed_seconds": 1.0665126722306013, "error": null}
+{"instance_id": "2022-06-02#001201", "recommendations": ["GRS003003035", "GRS087003000", "GRS434003000"], "elapsed_seconds": 1.041663222014904, "error": null}
+{"instance_id": "2022-06-02#001251", "recommendations": ["GRS319103008", "GRS014003032", "GRS343313003"], "elapsed_seconds": 1.0418474562466145, "error": null}
+{"instance_id": "2022-06-02#001288", "recommendations": ["GRS014003032", "CY0109561015", "GRS419003009"], "elapsed_seconds": 1.0421278830617666, "error": null}
+{"instance_id": "2022-06-02#001312", "recommendations": [], "elapsed_seconds": 7.813796401023865e-06, "error": null}
+{"instance_id": "2022-06-02#001330", "recommendations": ["GRS505003004", "GRS434003000", "GRS239003007"], "elapsed_seconds": 1.1281372960656881, "error": null}
+{"instance_id": "2022-06-02#001397", "recommendations": ["GRS014003032", "GRS434003000", "GRS323003012"], "elapsed_seconds": 1.050954781472683, "error": null}
+{"instance_id": "2022-06-02#001402", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0416183099150658, "error": null}
+{"instance_id": "2022-06-02#001448", "recommendations": ["GRS001003037", "GRS323003012", "GRS518003009"], "elapsed_seconds": 1.0480248052626848, "error": null}
+{"instance_id": "2022-06-02#001641", "recommendations": [], "elapsed_seconds": 7.592141628265381e-06, "error": null}
+{"instance_id": "2022-06-02#001715", "recommendations": ["GRS498003003", "GRS095003000", "GRS364253005"], "elapsed_seconds": 1.1055575590580702, "error": null}
+{"instance_id": "2022-06-02#001803", "recommendations": ["GRS434003000", "GRS014003032", "GRS003003035"], "elapsed_seconds": 1.0500561781227589, "error": null}
+{"instance_id": "2022-06-02#001866", "recommendations": ["GRS003003035", "GRS374003002", "GRS015003007"], "elapsed_seconds": 1.0687732174992561, "error": null}
+{"instance_id": "2022-06-02#001877", "recommendations": ["GRS323003012", "GRS087003000", "GRS432003028"], "elapsed_seconds": 1.0673457998782396, "error": null}
+{"instance_id": "2022-06-02#001930", "recommendations": ["GRS260333000", "GRS014003032", "GRS343313003"], "elapsed_seconds": 1.0437456090003252, "error": null}
+{"instance_id": "2022-06-02#001969", "recommendations": ["GRS346003007", "GRS449003003", "GRS314003005"], "elapsed_seconds": 1.0692918710410595, "error": null}
+{"instance_id": "2022-06-02#002094", "recommendations": ["GRS323003012", "GRS472003011", "GRS477003008"], "elapsed_seconds": 1.088556457310915, "error": null}
+{"instance_id": "2022-05-19#000042", "recommendations": ["GRS003003035", "GRS015003007", "GRS087003000"], "elapsed_seconds": 1.1445857677608728, "error": null}
+{"instance_id": "2022-05-19#000067", "recommendations": ["GRS323003012", "GRS003003035", "CY0109561015"], "elapsed_seconds": 1.040542084723711, "error": null}
+{"instance_id": "2022-05-19#000100", "recommendations": ["GRS014003032", "GRS245213004", "GRS015003007"], "elapsed_seconds": 1.0377410165965557, "error": null}
+{"instance_id": "2022-05-19#000218", "recommendations": ["GRS434003000"], "elapsed_seconds": 1.0349605418741703, "error": null}
+{"instance_id": "2022-05-19#000270", "recommendations": ["GRS310003009", "GRS359353000", "GRS239003007"], "elapsed_seconds": 1.0436995159834623, "error": null}
+{"instance_id": "2022-05-19#000307", "recommendations": ["GRS015003007", "GRS419003009", "GRS495003006"], "elapsed_seconds": 1.0436280220746994, "error": null}
+{"instance_id": "2022-05-19#000400", "recommendations": ["GRS003003035", "GRS323003012", "GRS260333000"], "elapsed_seconds": 1.032810939475894, "error": null}
+{"instance_id": "2022-05-19#000467", "recommendations": ["GRS003003035", "GRS426003000", "GRS014003032"], "elapsed_seconds": 1.0347144231200218, "error": null}
+{"instance_id": "2022-05-19#000523", "recommendations": ["CH0198251305", "GRC419120AD7"], "elapsed_seconds": 1.0027907826006413, "error": null}
+{"instance_id": "2022-05-19#000526", "recommendations": ["GRS003003035", "GRS368313003", "GRS432003028"], "elapsed_seconds": 1.053990911692381, "error": null}
+{"instance_id": "2022-05-19#000580", "recommendations": ["GRS419003009", "GRS282183003", "GRS393503008"], "elapsed_seconds": 1.032149814069271, "error": null}
+{"instance_id": "2022-05-19#000616", "recommendations": ["GRS260333000", "GRS003003035", "GRS434003000"], "elapsed_seconds": 1.0472306720912457, "error": null}
+{"instance_id": "2022-05-19#000620", "recommendations": ["GRS428003008", "GRS517003000", "GRS393503008"], "elapsed_seconds": 1.0530130881816149, "error": null}
+{"instance_id": "2022-05-19#000639", "recommendations": [], "elapsed_seconds": 7.856637239456177e-06, "error": null}
+{"instance_id": "2022-05-19#000641", "recommendations": ["GRS282183003", "GRS426003000", "GRS014003032"], "elapsed_seconds": 1.0363428518176079, "error": null}
+{"instance_id": "2022-05-19#000651", "recommendations": ["GRS426003000", "GRS003003035", "GRS419003009"], "elapsed_seconds": 1.0372464172542095, "error": null}
+{"instance_id": "2022-05-19#000694", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0555954352021217, "error": null}
+{"instance_id": "2022-05-19#000806", "recommendations": ["GRS484003009", "GRS070003009", "GRS396003006"], "elapsed_seconds": 1.0507811084389687, "error": null}
+{"instance_id": "2022-05-19#000845", "recommendations": ["GRS003003035", "GRS015003007", "GRS393503008"], "elapsed_seconds": 1.060021311044693, "error": null}
+{"instance_id": "2022-05-19#000847", "recommendations": ["GRF000153004", "GRC4951193D4", "GRC813119AD1"], "elapsed_seconds": 1.225120935589075, "error": null}
+{"instance_id": "2022-05-19#000848", "recommendations": [], "elapsed_seconds": 7.335096597671509e-06, "error": null}
+{"instance_id": "2022-05-19#000889", "recommendations": ["GRC5091217D9", "GRC5211214B5", "GRC281121BD8"], "elapsed_seconds": 1.0331659708172083, "error": null}
+{"instance_id": "2022-05-19#000892", "recommendations": ["GRS015003007", "GRS213213002", "CY0109232112"], "elapsed_seconds": 1.059443410485983, "error": null}
+{"instance_id": "2022-05-19#000909", "recommendations": ["GRS003003035", "GRS323003012"], "elapsed_seconds": 1.0267897509038448, "error": null}
+{"instance_id": "2022-05-19#001021", "recommendations": ["GRS204003008", "GRS359353000", "GRS470003013"], "elapsed_seconds": 1.0344655010849237, "error": null}
+{"instance_id": "2022-05-19#001111", "recommendations": ["GRS003003035", "LU0147414022", "GRS434003000"], "elapsed_seconds": 1.0328291077166796, "error": null}
+{"instance_id": "2022-05-19#001194", "recommendations": ["GRS406003004", "GRS445003007", "GRS147233001"], "elapsed_seconds": 1.0323086194694042, "error": null}
+{"instance_id": "2022-05-19#001262", "recommendations": [], "elapsed_seconds": 7.670372724533081e-06, "error": null}
+{"instance_id": "2022-05-19#001269", "recommendations": ["GRS343313003", "GRS393503008", "GRS517003000"], "elapsed_seconds": 1.0516299773007631, "error": null}
+{"instance_id": "2022-05-19#001301", "recommendations": ["GRS395363005", "GRS393503008", "GRS245213004"], "elapsed_seconds": 1.02981511130929, "error": null}
+{"instance_id": "2022-05-19#001330", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0277040153741837, "error": null}
+{"instance_id": "2022-05-19#001359", "recommendations": ["GRS003003035", "GRS495003006"], "elapsed_seconds": 0.9814275614917278, "error": null}
+{"instance_id": "2022-05-19#001456", "recommendations": ["GRS003003035", "GRC4261213D5", "GRC5091217D9"], "elapsed_seconds": 1.029959348961711, "error": null}
+{"instance_id": "2022-05-19#001514", "recommendations": ["GRS496003005", "GRS419003009", "GRS298343005"], "elapsed_seconds": 1.0331669207662344, "error": null}
+{"instance_id": "2022-05-19#001524", "recommendations": ["GRS015003007", "GRS372003004", "GRS289103004"], "elapsed_seconds": 1.0597564037889242, "error": null}
+{"instance_id": "2022-05-19#001715", "recommendations": ["GRS245213004", "GRS310003009", "GRS395363005"], "elapsed_seconds": 1.050696961581707, "error": null}
+{"instance_id": "2022-05-19#001937", "recommendations": ["GRS014003032"], "elapsed_seconds": 1.0406319200992584, "error": null}
+{"instance_id": "2022-05-19#002006", "recommendations": ["GRS323003012", "GRS003003035", "GRS014003032"], "elapsed_seconds": 1.0352501161396503, "error": null}
+{"instance_id": "2022-05-19#002053", "recommendations": ["GRS004013009", "GRS014003032", "GRS298343005"], "elapsed_seconds": 1.0466260872781277, "error": null}
+{"instance_id": "2022-05-19#002229", "recommendations": ["GRS368313003", "GRS015003007", "GRS477003008"], "elapsed_seconds": 1.1068618316203356, "error": null}
+{"instance_id": "2022-05-05#000012", "recommendations": ["CH0198251305"], "elapsed_seconds": 1.2632147129625082, "error": null}
+{"instance_id": "2022-05-05#000092", "recommendations": ["GRS015003007", "GRS003003035", "GRS323003012"], "elapsed_seconds": 1.0432171262800694, "error": null}
+{"instance_id": "2022-05-05#000104", "recommendations": ["GRS472003011", "GRS087003000", "GRS343313003"], "elapsed_seconds": 1.0563623048365116, "error": null}
+{"instance_id": "2022-05-05#000117", "recommendations": ["GRS245213004", "GRS003003035", "GRS015003007"], "elapsed_seconds": 1.0378586128354073, "error": null}
+{"instance_id": "2022-05-05#000244", "recommendations": ["GRS084003011", "GRS191213008", "GRS096003009"], "elapsed_seconds": 1.043875416740775, "error": null}
+{"instance_id": "2022-05-05#000252", "recommendations": ["GRS001003037", "GRS337003008", "GRS426003000"], "elapsed_seconds": 1.1292834542691708, "error": null}
+{"instance_id": "2022-05-05#000274", "recommendations": ["GRS087003000", "GRS337003008", "GRS343313003"], "elapsed_seconds": 1.0386331863701344, "error": null}
+{"instance_id": "2022-05-05#000279", "recommendations": ["GRS014003032", "GRS434003000", "GRS003003035"], "elapsed_seconds": 1.031158896163106, "error": null}
+{"instance_id": "2022-05-05#000431", "recommendations": ["GRS419003009", "GRS298343005", "GRS323003012"], "elapsed_seconds": 1.0419260039925575, "error": null}
+{"instance_id": "2022-05-05#000451", "recommendations": ["GRS498003003", "GRS345503007", "GRS337003008"], "elapsed_seconds": 1.074520843103528, "error": null}
+{"instance_id": "2022-05-05#000493", "recommendations": ["GRS289103004", "GRS323003012", "GRS393503008"], "elapsed_seconds": 1.0503372680395842, "error": null}
+{"instance_id": "2022-05-05#000559", "recommendations": ["GRS314003005", "GRS003003035", "GRS426003000"], "elapsed_seconds": 1.03044019266963, "error": null}
+{"instance_id": "2022-05-05#000573", "recommendations": ["GRS343313003", "GRS323003012", "GRS191213008"], "elapsed_seconds": 1.0421145986765623, "error": null}
+{"instance_id": "2022-05-05#000602", "recommendations": ["GRS426003000", "GRS003003035", "GRS298343005"], "elapsed_seconds": 1.0321353562176228, "error": null}
+{"instance_id": "2022-05-05#000617", "recommendations": ["GRS260333000", "GRS003003035", "GRS359353000"], "elapsed_seconds": 1.0297935660928488, "error": null}
+{"instance_id": "2022-05-05#000665", "recommendations": ["GRS343313003", "GRS432003028", "CY0109561015"], "elapsed_seconds": 1.0959906578063965, "error": null}
+{"instance_id": "2022-05-05#000774", "recommendations": ["GRS003003035", "GRS014003032", "GRS015003007"], "elapsed_seconds": 1.0322603601962328, "error": null}
+{"instance_id": "2022-05-05#000807", "recommendations": ["GRS323003012", "GRS393503008", "GRS260333000"], "elapsed_seconds": 1.0520794168114662, "error": null}
+{"instance_id": "2022-05-05#000865", "recommendations": ["GRS372003004", "GRS323003012", "GRS015003007"], "elapsed_seconds": 1.0582378301769495, "error": null}
+{"instance_id": "2022-05-05#001012", "recommendations": ["GRS314003005", "GRS434003000", "GRS014003032"], "elapsed_seconds": 1.051385723054409, "error": null}
+{"instance_id": "2022-05-05#001063", "recommendations": ["GRS003003035", "GRC4971221B3", "GRC5091217D9"], "elapsed_seconds": 1.0410072915256023, "error": null}
+{"instance_id": "2022-05-05#001096", "recommendations": ["GRS087003000", "GRS239003007", "GRS323003012"], "elapsed_seconds": 1.0746643245220184, "error": null}
+{"instance_id": "2022-05-05#001146", "recommendations": ["GRS003003035", "GRS087003000", "GRS015003007"], "elapsed_seconds": 1.0507627539336681, "error": null}
+{"instance_id": "2022-04-21#000112", "recommendations": ["GRS343313003", "GRS239003007", "GRS419003009"], "elapsed_seconds": 1.149118721485138, "error": null}
+{"instance_id": "2022-04-21#000151", "recommendations": ["GRS191213008", "GRS432003028", "GRS003003035"], "elapsed_seconds": 1.040283927693963, "error": null}
+{"instance_id": "2022-04-21#000191", "recommendations": ["GRS428003008", "GRS517003000", "GRS393503008"], "elapsed_seconds": 1.0446179583668709, "error": null}
+{"instance_id": "2022-04-21#000208", "recommendations": ["GRS385113006", "GRS003003035", "GRS144003001"], "elapsed_seconds": 1.0671118162572384, "error": null}
+{"instance_id": "2022-04-21#000244", "recommendations": ["GRS419003009", "GRS003003035", "GRS495003006"], "elapsed_seconds": 1.0550979226827621, "error": null}
+{"instance_id": "2022-04-21#000289", "recommendations": ["GRS298343005", "GRS496003005", "GRS337003008"], "elapsed_seconds": 1.0317980907857418, "error": null}
+{"instance_id": "2022-04-21#000428", "recommendations": ["GRS003003035", "GRS419003009", "GRS245213004"], "elapsed_seconds": 1.074315333738923, "error": null}
+{"instance_id": "2022-04-21#000485", "recommendations": ["GRS434003000", "GRS245213004", "GRS359353000"], "elapsed_seconds": 1.0422936603426933, "error": null}
+{"instance_id": "2022-04-21#000491", "recommendations": ["GRS145003000", "GRS323003012", "GRS434003000"], "elapsed_seconds": 1.0442619863897562, "error": null}
+{"instance_id": "2022-04-21#000515", "recommendations": ["GRS015003007", "GRS320313000", "GRS424003002"], "elapsed_seconds": 1.044300066307187, "error": null}
+{"instance_id": "2022-04-21#000631", "recommendations": ["GRS498003003", "GRS088003017", "GRS282183003"], "elapsed_seconds": 1.0719012711197138, "error": null}
+{"instance_id": "2022-04-21#000680", "recommendations": ["GRS014003032", "GRS245213004", "GRS323003012"], "elapsed_seconds": 1.0331265907734632, "error": null}
+{"instance_id": "2022-04-07#000029", "recommendations": ["GRS518003009", "GRS426003000", "GRS434003000"], "elapsed_seconds": 1.0902203191071749, "error": null}
+{"instance_id": "2022-04-07#000139", "recommendations": ["GRS003003035", "GRS191213008", "GRS319103008"], "elapsed_seconds": 1.0460374876856804, "error": null}
+{"instance_id": "2022-04-07#000141", "recommendations": ["GRS298343005", "GRS084003011", "GRS087003000"], "elapsed_seconds": 1.0391789618879557, "error": null}
+{"instance_id": "2022-04-07#000158", "recommendations": ["GRC4971221B3", "GRF000036001", "GRF000045002"], "elapsed_seconds": 1.2563609648495913, "error": null}
+{"instance_id": "2022-04-07#000176", "recommendations": ["GRS014003032", "GRS504003021", "GRS393503008"], "elapsed_seconds": 1.058835968375206, "error": null}
+{"instance_id": "2022-04-07#000243", "recommendations": ["GRS518003009", "GRS509003018", "GRS004013009"], "elapsed_seconds": 1.0461789071559906, "error": null}
+{"instance_id": "2022-04-07#000274", "recommendations": ["GRS346003007", "GRS426003000", "GRS281003004"], "elapsed_seconds": 1.0761002507060766, "error": null}
+{"instance_id": "2022-04-07#000341", "recommendations": ["GRS343313003", "GRS014003032", "GRS191213008"], "elapsed_seconds": 1.044607788324356, "error": null}
+{"instance_id": "2022-04-07#000366", "recommendations": ["GRS004013009", "GRS426003000", "GRS419003009"], "elapsed_seconds": 1.0326107684522867, "error": null}
+{"instance_id": "2022-04-07#000384", "recommendations": ["GRS393503008", "GRS426003000", "100974271034"], "elapsed_seconds": 1.0767246391624212, "error": null}
+{"instance_id": "2022-04-07#000565", "recommendations": ["GRS419003009", "GRS260333000", "GRS359353000"], "elapsed_seconds": 1.0383011251688004, "error": null}
+{"instance_id": "2022-04-07#000621", "recommendations": ["GRS395363005", "GRS004013009", "GRS419003009"], "elapsed_seconds": 1.0472332052886486, "error": null}
+{"instance_id": "2022-04-07#000633", "recommendations": ["GRC281121BD8", "GRC5211214B5", "GRC4261213D5"], "elapsed_seconds": 1.156055685132742, "error": null}
+{"instance_id": "2022-04-07#000668", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0310087632387877, "error": null}
+{"instance_id": "2022-03-24#000002", "recommendations": [], "elapsed_seconds": 6.20037317276001e-05, "error": null}
+{"instance_id": "2022-03-24#000013", "recommendations": ["GRS393503008", "100974271034"], "elapsed_seconds": 1.1903304811567068, "error": null}
+{"instance_id": "2022-03-24#000023", "recommendations": ["GRS260333000", "GRS393503008", "GRS434003000"], "elapsed_seconds": 1.0524653680622578, "error": null}
+{"instance_id": "2022-03-24#000076", "recommendations": ["GRS518003009", "GRS323003012", "GRS497003012"], "elapsed_seconds": 1.0377179142087698, "error": null}
+{"instance_id": "2022-03-24#000093", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0412964802235365, "error": null}
+{"instance_id": "2022-03-24#000230", "recommendations": ["GRS434003000", "CH0198251305", "GRS015003007"], "elapsed_seconds": 1.0376274529844522, "error": null}
+{"instance_id": "2022-03-24#000255", "recommendations": ["GRS239003007", "GRS323003012", "GRS434003000"], "elapsed_seconds": 1.0579537246376276, "error": null}
+{"instance_id": "2022-03-24#000265", "recommendations": ["GRS495003006", "GRS434003000", "GRS337003008"], "elapsed_seconds": 1.0457171332091093, "error": null}
+{"instance_id": "2022-03-24#000527", "recommendations": ["BE0974303357", "GRS003003035", "GRS419003009"], "elapsed_seconds": 1.0429374985396862, "error": null}
+{"instance_id": "2022-03-24#000531", "recommendations": ["GRS434003000", "GRS245213004", "GRS518003009"], "elapsed_seconds": 1.0750691015273333, "error": null}
+{"instance_id": "2022-03-24#000535", "recommendations": ["GRS015003007", "GRS003003035", "GRS298343005"], "elapsed_seconds": 1.038140669465065, "error": null}
+{"instance_id": "2022-03-24#000613", "recommendations": ["GRS260333000", "GRS426003000", "GRS419003009"], "elapsed_seconds": 1.0574015565216541, "error": null}
+{"instance_id": "2022-03-24#000626", "recommendations": ["GRS434003000", "GRS088003017", "GRS323003012"], "elapsed_seconds": 1.0417657997459173, "error": null}
+{"instance_id": "2022-03-24#000628", "recommendations": ["GRS337003008", "GRS496003005", "GRS281003004"], "elapsed_seconds": 1.1026502680033445, "error": null}
+{"instance_id": "2022-03-24#000634", "recommendations": ["GRS323003012", "GRS517003000", "GRS343313003"], "elapsed_seconds": 1.0481858793646097, "error": null}
+{"instance_id": "2022-03-24#000653", "recommendations": ["GRS014003032", "GRS434003000", "GRS260333000"], "elapsed_seconds": 1.0652699284255505, "error": null}
+{"instance_id": "2022-03-24#000711", "recommendations": ["GRS260333000", "GRS426003000", "GRS393503008"], "elapsed_seconds": 1.045028056949377, "error": null}
+{"instance_id": "2022-03-24#000897", "recommendations": ["GRS087003000", "GRS191213008", "GRS070003009"], "elapsed_seconds": 1.0594693385064602, "error": null}
+{"instance_id": "2022-03-24#000948", "recommendations": ["GRS015003007", "GRS434003000"], "elapsed_seconds": 1.0432399082928896, "error": null}
+{"instance_id": "2022-03-24#001007", "recommendations": ["GRS518003009", "GRS004013009", "GRS298343005"], "elapsed_seconds": 1.0459119528532028, "error": null}
+{"instance_id": "2022-03-24#001124", "recommendations": ["GRS003003035", "GRS145003000", "GRS434003000"], "elapsed_seconds": 1.0358684323728085, "error": null}
+{"instance_id": "2022-03-24#001290", "recommendations": [], "elapsed_seconds": 7.51204788684845e-06, "error": null}
+{"instance_id": "2022-03-24#001342", "recommendations": ["GRS260333000", "GRS434003000", "GRS495003006"], "elapsed_seconds": 1.033647321164608, "error": null}
+{"instance_id": "2022-03-24#001356", "recommendations": ["GRS419003009", "GRS395363005", "GRS434003000"], "elapsed_seconds": 1.043908728286624, "error": null}
+{"instance_id": "2022-03-24#001380", "recommendations": ["GRS015003007", "GRS003003035", "GRS014003032"], "elapsed_seconds": 1.032081076875329, "error": null}
+{"instance_id": "2022-03-24#001392", "recommendations": ["GRS070003009", "CY0109561015", "GRS323003012"], "elapsed_seconds": 1.0315965842455626, "error": null}
+{"instance_id": "2022-03-24#001441", "recommendations": [], "elapsed_seconds": 7.567927241325378e-06, "error": null}
+{"instance_id": "2022-03-24#001485", "recommendations": [], "elapsed_seconds": 4.542991518974304e-06, "error": null}
+{"instance_id": "2022-03-24#001487", "recommendations": ["GRS087003000", "GRS434003000", "GRS014003032"], "elapsed_seconds": 1.0546050686389208, "error": null}
+{"instance_id": "2022-03-24#001558", "recommendations": ["GRS434003000", "GRS518003009"], "elapsed_seconds": 1.0277120750397444, "error": null}
+{"instance_id": "2022-03-10#000095", "recommendations": ["GRS298343005"], "elapsed_seconds": 1.101076140999794, "error": null}
+{"instance_id": "2022-03-10#000112", "recommendations": ["GRS147233001", "GRS003003035", "100974271034"], "elapsed_seconds": 1.079531479626894, "error": null}
+{"instance_id": "2022-03-10#000200", "recommendations": ["GRS289103004", "GRS384003000", "GRS364253005"], "elapsed_seconds": 1.0368652883917093, "error": null}
+{"instance_id": "2022-03-10#000223", "recommendations": ["GRS084003011", "GRS310003009", "GRS332073006"], "elapsed_seconds": 1.0543081853538752, "error": null}
+{"instance_id": "2022-03-10#000224", "recommendations": ["GRS003003035", "GRF000031002"], "elapsed_seconds": 1.0322033297270536, "error": null}
+{"instance_id": "2022-03-10#000363", "recommendations": ["GRS323003012", "GRS003003035", "GRS298343005"], "elapsed_seconds": 1.0310575608164072, "error": null}
+{"instance_id": "2022-03-10#000365", "recommendations": ["GRS314003005", "GRS015003007", "GRS001003037"], "elapsed_seconds": 1.0323552209883928, "error": null}
+{"instance_id": "2022-03-10#000376", "recommendations": ["GRS393503008", "GRS245213004", "GRS495003006"], "elapsed_seconds": 1.0454705189913511, "error": null}
+{"instance_id": "2022-03-10#000409", "recommendations": ["GRS432003028", "GRS323003012", "GRS498003003"], "elapsed_seconds": 1.0375222694128752, "error": null}
+{"instance_id": "2022-03-10#000412", "recommendations": ["GRS496003005", "GRS014003032", "GRS343313003"], "elapsed_seconds": 1.0480206497013569, "error": null}
+{"instance_id": "2022-03-10#000471", "recommendations": ["GRS372003004", "GRS434003000", "GRS419003009"], "elapsed_seconds": 1.0456227287650108, "error": null}
+{"instance_id": "2022-03-10#000615", "recommendations": ["GRS003003035", "GRS323003012"], "elapsed_seconds": 1.0399069264531136, "error": null}
+{"instance_id": "2022-03-10#000795", "recommendations": ["GRS014003032", "GRS323003012", "GRS003003035"], "elapsed_seconds": 1.0350706167519093, "error": null}
+{"instance_id": "2022-03-10#000817", "recommendations": ["GRS260333000", "GRS014003032", "CY0109561015"], "elapsed_seconds": 1.0447099171578884, "error": null}
+{"instance_id": "2022-03-10#000930", "recommendations": ["GRS131003006", "GRS084003011", "GRS343313003"], "elapsed_seconds": 1.0538729280233383, "error": null}
+{"instance_id": "2022-03-10#001045", "recommendations": ["GRS426003000", "GRS260333000", "GRS419003009"], "elapsed_seconds": 1.0428666360676289, "error": null}
+{"instance_id": "2022-03-10#001080", "recommendations": ["GRS323003012", "CY0109561015", "GRS014003032"], "elapsed_seconds": 1.0431870445609093, "error": null}
+{"instance_id": "2022-03-10#001097", "recommendations": ["GRS393503008", "GRS428003008", "GRS087003000"], "elapsed_seconds": 1.041262712329626, "error": null}
+{"instance_id": "2022-03-10#001110", "recommendations": ["GR0124036709", "GR0118020685"], "elapsed_seconds": 1.044828087091446, "error": null}
+{"instance_id": "2022-03-10#001142", "recommendations": [], "elapsed_seconds": 7.754191756248474e-06, "error": null}
+{"instance_id": "2022-03-10#001170", "recommendations": ["GRS004013009"], "elapsed_seconds": 1.0453460719436407, "error": null}
+{"instance_id": "2022-03-10#001187", "recommendations": ["GRS015003007", "GRS298343005", "GRS343313003"], "elapsed_seconds": 1.049017334356904, "error": null}
+{"instance_id": "2022-03-10#001225", "recommendations": ["GRS495003006", "GRS426003000", "GRS438003006"], "elapsed_seconds": 1.0438058711588383, "error": null}
+{"instance_id": "2022-03-10#001312", "recommendations": ["GRS004013009", "GRS393503008", "GRS496003005"], "elapsed_seconds": 1.044086616486311, "error": null}
+{"instance_id": "2022-03-10#001389", "recommendations": ["GRS298343005", "GRS419003009", "GRS359353000"], "elapsed_seconds": 1.064537938684225, "error": null}
+{"instance_id": "2022-03-10#001443", "recommendations": ["GRS518003009", "GRS426003000", "GRS434003000"], "elapsed_seconds": 1.0323688890784979, "error": null}
+{"instance_id": "2022-03-10#001476", "recommendations": ["GRS449003003", "GRS281003004", "GRS014003032"], "elapsed_seconds": 1.0339740309864283, "error": null}
+{"instance_id": "2022-03-10#001513", "recommendations": [], "elapsed_seconds": 7.553026080131531e-06, "error": null}
+{"instance_id": "2022-03-10#001527", "recommendations": ["GRS070003009", "GRS393503008", "GRS003003035"], "elapsed_seconds": 1.0409740805625916, "error": null}
+{"instance_id": "2022-03-10#001614", "recommendations": ["GRS014003032", "GRS003003035", "GRS419003009"], "elapsed_seconds": 1.0630232244729996, "error": null}
+{"instance_id": "2022-03-10#001647", "recommendations": ["GRS245213004", "GRS239003007", "GRS191213008"], "elapsed_seconds": 1.0748855359852314, "error": null}
+{"instance_id": "2022-03-10#001650", "recommendations": ["GRS310003009", "GRS426003000"], "elapsed_seconds": 1.0323558915406466, "error": null}
+{"instance_id": "2022-03-10#001723", "recommendations": ["GRS434003000", "CY0109561015", "GRS015003007"], "elapsed_seconds": 1.0371366310864687, "error": null}
+{"instance_id": "2022-03-10#001763", "recommendations": ["GRF000023009"], "elapsed_seconds": 1.1763860154896975, "error": null}
+{"instance_id": "2022-03-10#001787", "recommendations": ["GRS015003007", "GRF000036001", "GRF000037009"], "elapsed_seconds": 1.0374559164047241, "error": null}
+{"instance_id": "2022-03-10#001895", "recommendations": ["GRS003003035", "GRS260333000", "GRS084003011"], "elapsed_seconds": 1.0388463214039803, "error": null}
+{"instance_id": "2022-03-10#001924", "recommendations": ["GRS329503007", "GRS393503008", "GRS281101006"], "elapsed_seconds": 1.0433443672955036, "error": null}
+{"instance_id": "2022-03-10#002034", "recommendations": ["GRS003003035", "CH0198251305"], "elapsed_seconds": 1.0438232012093067, "error": null}
+{"instance_id": "2022-03-10#002145", "recommendations": ["GRS003003035", "GRS260333000", "GRS426003000"], "elapsed_seconds": 1.0517289992421865, "error": null}
+{"instance_id": "2022-03-10#002170", "recommendations": ["GRS001003037", "CY0109561015", "GRS015003007"], "elapsed_seconds": 1.0474267099052668, "error": null}
+{"instance_id": "2022-02-24#000031", "recommendations": ["GRS245213004", "GRS191213008", "GRS426003000"], "elapsed_seconds": 1.1032206565141678, "error": null}
+{"instance_id": "2022-02-24#000042", "recommendations": ["GRS497003012", "CY0109561015", "GRS393503008"], "elapsed_seconds": 1.059631446376443, "error": null}
+{"instance_id": "2022-02-24#000250", "recommendations": ["GRS003003035", "GRS015003007", "GRS323003012"], "elapsed_seconds": 1.0552752874791622, "error": null}
+{"instance_id": "2022-02-24#000279", "recommendations": ["GRS395363005", "GRS461003006", "GRS396003006"], "elapsed_seconds": 1.0628116559237242, "error": null}
+{"instance_id": "2022-02-24#000304", "recommendations": ["GRS003003035", "GRS015003007", "GRS495003006"], "elapsed_seconds": 1.0446954052895308, "error": null}
+{"instance_id": "2022-02-24#000422", "recommendations": ["GRC4971221B3", "GRC5091217D9"], "elapsed_seconds": 1.1867079194635153, "error": null}
+{"instance_id": "2022-02-24#000472", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0392236709594727, "error": null}
+{"instance_id": "2022-02-24#000489", "recommendations": ["GRS281003004", "GRS402003008", "GRS505003004"], "elapsed_seconds": 1.074535870924592, "error": null}
+{"instance_id": "2022-02-24#000504", "recommendations": ["GRS003003035", "GRS419003009"], "elapsed_seconds": 1.0354695450514555, "error": null}
+{"instance_id": "2022-02-24#000612", "recommendations": ["GRS245213004", "GRS393503008", "GRS419003009"], "elapsed_seconds": 1.0481782611459494, "error": null}
+{"instance_id": "2022-02-24#000619", "recommendations": ["GRS434003000", "GRS015003007", "GRS191213008"], "elapsed_seconds": 1.0444678403437138, "error": null}
+{"instance_id": "2022-02-24#000645", "recommendations": ["GRS282183003", "GRS298343005", "GRS496003005"], "elapsed_seconds": 1.0403531324118376, "error": null}
+{"instance_id": "2022-02-24#000756", "recommendations": ["GRS509003018", "GRS395363005", "GRS487003006"], "elapsed_seconds": 1.0432645920664072, "error": null}
+{"instance_id": "2022-02-24#000759", "recommendations": [], "elapsed_seconds": 6.901100277900696e-06, "error": null}
+{"instance_id": "2022-02-24#000943", "recommendations": ["GRS393503008", "GRS260333000"], "elapsed_seconds": 1.0373071748763323, "error": null}
+{"instance_id": "2022-02-24#000957", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0388550329953432, "error": null}
+{"instance_id": "2022-02-24#001030", "recommendations": ["GRS015003007", "GRS323003012", "GRS434003000"], "elapsed_seconds": 1.064368799328804, "error": null}
+{"instance_id": "2022-02-24#001066", "recommendations": ["GRC4971221B3", "GRC5091217D9", "GRS372003004"], "elapsed_seconds": 1.0566435512155294, "error": null}
+{"instance_id": "2022-02-24#001076", "recommendations": ["GRF000036001", "GRC4971221B3", "GRF000093002"], "elapsed_seconds": 1.2631734162569046, "error": null}
+{"instance_id": "2022-02-24#001087", "recommendations": ["GRS434003000", "GRC419120AD7", "GRS015003007"], "elapsed_seconds": 1.0276670772582293, "error": null}
+{"instance_id": "2022-02-24#001273", "recommendations": ["GRS289103004", "GRS359353000", "GRS003003035"], "elapsed_seconds": 1.058749981224537, "error": null}
+{"instance_id": "2022-02-24#001305", "recommendations": ["GRS003003035", "GRS281003004", "GRC281121BD8"], "elapsed_seconds": 1.0253369230777025, "error": null}
+{"instance_id": "2022-02-24#001350", "recommendations": ["GRS419003009"], "elapsed_seconds": 1.0422710087150335, "error": null}
+{"instance_id": "2022-02-24#001370", "recommendations": ["GRS015003007", "GRS323003012", "GRS475003018"], "elapsed_seconds": 1.064993528649211, "error": null}
+{"instance_id": "2022-02-24#001371", "recommendations": ["GRS320313000", "GRS495003006"], "elapsed_seconds": 1.0501969959586859, "error": null}
+{"instance_id": "2022-02-24#001383", "recommendations": ["GRS426003000", "GRS015003007", "GRS323003012"], "elapsed_seconds": 1.0607506092637777, "error": null}
+{"instance_id": "2022-02-24#001392", "recommendations": ["GRS419003009", "GRS260333000", "GRS393503008"], "elapsed_seconds": 1.054777504876256, "error": null}
+{"instance_id": "2022-02-24#001450", "recommendations": ["GRS472003011", "GRS343313003", "GRS434003000"], "elapsed_seconds": 1.0614779964089394, "error": null}
+{"instance_id": "2022-02-24#001460", "recommendations": ["GRS014003032", "GRS015003007", "GRS003003035"], "elapsed_seconds": 1.0549633000046015, "error": null}
+{"instance_id": "2022-02-24#001479", "recommendations": ["GRS003003035", "GRS434003000", "GRS015003007"], "elapsed_seconds": 1.0691794287413359, "error": null}
+{"instance_id": "2022-02-24#001529", "recommendations": ["GRS434003000"], "elapsed_seconds": 1.0550789590924978, "error": null}
+{"instance_id": "2022-02-24#001728", "recommendations": ["GRS419003009", "GRS393503008", "GRS260333000"], "elapsed_seconds": 1.057098800316453, "error": null}
+{"instance_id": "2022-02-24#001734", "recommendations": ["GRS372003004", "GRS213213002", "GRS323003012"], "elapsed_seconds": 1.0571207478642464, "error": null}
+{"instance_id": "2022-02-24#001767", "recommendations": ["GRS074083007", "GRS294003009", "GRS395363005"], "elapsed_seconds": 1.0898819845169783, "error": null}
+{"instance_id": "2022-02-24#001879", "recommendations": ["GRF000036001", "GRS495003006", "GRS298343005"], "elapsed_seconds": 1.191497065126896, "error": null}
+{"instance_id": "2022-02-24#001968", "recommendations": ["GRS003003035", "GRS015003007"], "elapsed_seconds": 1.0436280202120543, "error": null}
+{"instance_id": "2022-02-24#002050", "recommendations": [], "elapsed_seconds": 7.897615432739258e-06, "error": null}
+{"instance_id": "2022-02-24#002098", "recommendations": ["GRS289103004", "GRS412503005", "GRS517003000"], "elapsed_seconds": 1.0907206162810326, "error": null}
+{"instance_id": "2022-02-24#002127", "recommendations": ["GRS014003032", "GRS015003007", "GRS323003012"], "elapsed_seconds": 1.0535748768597841, "error": null}
+{"instance_id": "2022-02-24#002137", "recommendations": ["GRS014003032", "GRS015003007", "GRS323003012"], "elapsed_seconds": 1.0445832405239344, "error": null}
+{"instance_id": "2022-02-24#002141", "recommendations": ["GRS393503008", "GRS473003002", "GRS518003009"], "elapsed_seconds": 1.041869129985571, "error": null}
+{"instance_id": "2022-02-10#000079", "recommendations": ["GRS003003035", "GRS434003000", "GRS014003032"], "elapsed_seconds": 1.1037082709372044, "error": null}
+{"instance_id": "2022-02-10#000156", "recommendations": ["GRC281121BD8", "GRS434003000", "GRC5091217D9"], "elapsed_seconds": 1.0169894117861986, "error": null}
+{"instance_id": "2022-02-10#000158", "recommendations": ["GRS343313003", "GRS015003007", "GRS396003006"], "elapsed_seconds": 1.0759168174117804, "error": null}
+{"instance_id": "2022-02-10#000190", "recommendations": ["GRS359353000", "GRS426003000", "GRS260333000"], "elapsed_seconds": 1.042098930105567, "error": null}
+{"instance_id": "2022-02-10#000236", "recommendations": ["GRS001003037", "GRS332073006", "GRS281003004"], "elapsed_seconds": 1.0471824370324612, "error": null}
+{"instance_id": "2022-02-10#000248", "recommendations": ["GRS310003009", "GRS432003028", "GRS323003012"], "elapsed_seconds": 1.0639925003051758, "error": null}
+{"instance_id": "2022-02-10#000375", "recommendations": ["GRS426003000", "GRS469003024", "GRS395363005"], "elapsed_seconds": 1.056609695777297, "error": null}
+{"instance_id": "2022-02-10#000407", "recommendations": ["GRS003003035", "GRS015003007", "CY0109561015"], "elapsed_seconds": 1.0432190131396055, "error": null}
+{"instance_id": "2022-02-10#000465", "recommendations": ["GRS003003035", "GRS014003032", "GRS015003007"], "elapsed_seconds": 1.0386329647153616, "error": null}
+{"instance_id": "2022-02-10#000527", "recommendations": ["GRS496003005", "GRS145003000", "GRS323003012"], "elapsed_seconds": 1.0712910369038582, "error": null}
+{"instance_id": "2022-02-10#000626", "recommendations": ["GRS003003035", "GRS265003004", "GRS426003000"], "elapsed_seconds": 1.050843857228756, "error": null}
+{"instance_id": "2022-02-10#000692", "recommendations": ["GRS191213008", "GRS003003035", "GRS014003032"], "elapsed_seconds": 1.039347492158413, "error": null}
+{"instance_id": "2022-02-10#000767", "recommendations": ["GRS346003007", "GRS518003009", "GRS275073005"], "elapsed_seconds": 1.0686179399490356, "error": null}
+{"instance_id": "2022-02-10#000777", "recommendations": ["GRS087003000", "GRS497003012", "GRS096003009"], "elapsed_seconds": 1.0606128834187984, "error": null}
+{"instance_id": "2022-02-10#000819", "recommendations": ["GRS434003000", "GRS003003035"], "elapsed_seconds": 0.937913503497839, "error": null}
+{"instance_id": "2022-01-27#000023", "recommendations": ["GRS003003035", "GRS015003007", "GRS320313000"], "elapsed_seconds": 1.0850516073405743, "error": null}
+{"instance_id": "2022-01-27#000197", "recommendations": [], "elapsed_seconds": 7.603317499160767e-06, "error": null}
+{"instance_id": "2022-01-27#000283", "recommendations": ["GRS277023008"], "elapsed_seconds": 1.0366851557046175, "error": null}
+{"instance_id": "2022-01-27#000295", "recommendations": ["GRS504003021", "GRS427003009", "GRS359353000"], "elapsed_seconds": 1.0553546641021967, "error": null}
+{"instance_id": "2022-01-27#000297", "recommendations": ["GRS393503008", "GRS419003009", "GRS260333000"], "elapsed_seconds": 1.0384217016398907, "error": null}
+{"instance_id": "2022-01-27#000313", "recommendations": ["GRS379233000", "GRS282183003", "GRS014003032"], "elapsed_seconds": 1.0426956545561552, "error": null}
+{"instance_id": "2022-01-27#000357", "recommendations": ["GRS470003013", "GRS014003032", "GRS395363005"], "elapsed_seconds": 1.0517956241965294, "error": null}
+{"instance_id": "2022-01-27#000405", "recommendations": ["GRS419003009", "GRS003003035", "GRS145003000"], "elapsed_seconds": 1.0678721237927675, "error": null}
+{"instance_id": "2022-01-27#000424", "recommendations": ["GRS393503008", "GRS496003005", "GRS282183003"], "elapsed_seconds": 1.1076707541942596, "error": null}
+{"instance_id": "2022-01-27#000426", "recommendations": ["GRS014003032", "GRS001003037", "GRS395363005"], "elapsed_seconds": 1.0522673167288303, "error": null}
+{"instance_id": "2022-01-27#000428", "recommendations": ["GRS087003000", "GRS289103004", "GRS323003012"], "elapsed_seconds": 1.0516575202345848, "error": null}
+{"instance_id": "2022-01-27#000442", "recommendations": ["BE0974303357", "GRS428003008", "GRS001003037"], "elapsed_seconds": 1.059877971187234, "error": null}
+{"instance_id": "2022-01-27#000493", "recommendations": ["GRS282183003", "GRS003003035", "GRS222213001"], "elapsed_seconds": 1.0529625341296196, "error": null}
+{"instance_id": "2022-01-27#000534", "recommendations": ["CH0198251305", "GRC281121BD8", "GRS397003005"], "elapsed_seconds": 1.1904466077685356, "error": null}
+{"instance_id": "2022-01-27#000536", "recommendations": ["GRS003003035", "GRS419003009", "GRS260333000"], "elapsed_seconds": 1.0462831165641546, "error": null}
+{"instance_id": "2022-01-27#000651", "recommendations": ["GRS426003000", "GRS015003007", "GRS323003012"], "elapsed_seconds": 1.0621427185833454, "error": null}
+{"instance_id": "2022-01-27#000661", "recommendations": ["GRS003003035", "GRS434003000", "GRS323003012"], "elapsed_seconds": 1.0418470744043589, "error": null}
+{"instance_id": "2022-01-27#000897", "recommendations": [], "elapsed_seconds": 8.100643754005432e-06, "error": null}
+{"instance_id": "2022-01-27#000917", "recommendations": ["GRS522003003", "GRS337003008", "GRS498003003"], "elapsed_seconds": 1.0520620346069336, "error": null}
+{"instance_id": "2022-01-27#001055", "recommendations": ["GRS434003000", "GRS245213004", "GRS432003028"], "elapsed_seconds": 1.076325697824359, "error": null}
+{"instance_id": "2022-01-13#000025", "recommendations": ["GRS470003013", "GRS518003009", "GRS426003000"], "elapsed_seconds": 1.127254767343402, "error": null}
+{"instance_id": "2022-01-13#000033", "recommendations": ["GRS518003009", "GRS426003000", "GRS003003035"], "elapsed_seconds": 1.053223742172122, "error": null}
+{"instance_id": "2022-01-13#000158", "recommendations": ["GRS289103004", "BE0974303357", "GRS323003012"], "elapsed_seconds": 1.0516805090010166, "error": null}
+{"instance_id": "2022-01-13#000253", "recommendations": ["GRS393503008", "GRS496003005", "GRS260333000"], "elapsed_seconds": 1.071127599105239, "error": null}
+{"instance_id": "2022-01-13#000315", "recommendations": ["GRS496003005", "GRS145003000", "GRS191213008"], "elapsed_seconds": 1.0397820230573416, "error": null}
+{"instance_id": "2022-01-13#000353", "recommendations": ["GRS434003000", "GRS014003032", "GRS393503008"], "elapsed_seconds": 1.0733195394277573, "error": null}
+{"instance_id": "2022-01-13#000395", "recommendations": ["GRS498003003"], "elapsed_seconds": 1.0188752841204405, "error": null}
+{"instance_id": "2022-01-13#000420", "recommendations": ["GRS191213008", "GRS419003009", "GRS314003005"], "elapsed_seconds": 1.05189723148942, "error": null}
+{"instance_id": "2022-01-13#000518", "recommendations": ["GRS015003007", "GRS472003011", "GRS260333000"], "elapsed_seconds": 1.053255943581462, "error": null}
+{"instance_id": "2022-01-13#000521", "recommendations": ["GRS434003000", "GRS419003009", "GRS323003012"], "elapsed_seconds": 1.0504776742309332, "error": null}
+{"instance_id": "2022-01-13#000530", "recommendations": ["GRS260333000", "GRS426003000", "GRS393503008"], "elapsed_seconds": 1.0446752570569515, "error": null}
+{"instance_id": "2022-01-13#000590", "recommendations": ["GRS003003035", "GRS015003007", "GRS323003012"], "elapsed_seconds": 1.0380246546119452, "error": null}
+{"instance_id": "2022-01-13#000593", "recommendations": ["GRS087003000", "GRS402003008", "GRS015003007"], "elapsed_seconds": 1.04738543741405, "error": null}
+{"instance_id": "2022-01-13#000608", "recommendations": ["GRS014003032", "GRS522003003", "GRS281003004"], "elapsed_seconds": 1.0716845113784075, "error": null}
+{"instance_id": "2022-01-13#000709", "recommendations": ["GRS329503007", "GRS373173004", "GRS393503008"], "elapsed_seconds": 1.0473901759833097, "error": null}
+{"instance_id": "2021-12-30#000000", "recommendations": ["GRS419003009", "GRS343313003", "GRS518003009"], "elapsed_seconds": 1.1233526896685362, "error": null}
+{"instance_id": "2021-12-30#000155", "recommendations": [], "elapsed_seconds": 7.895752787590027e-06, "error": null}
+{"instance_id": "2021-12-30#000303", "recommendations": ["GRS393503008", "GRS015003007", "GRS003003035"], "elapsed_seconds": 1.0576499309390783, "error": null}
+{"instance_id": "2021-12-30#000306", "recommendations": ["GRS403003007", "GRS260333000", "GRS145003000"], "elapsed_seconds": 1.0492685548961163, "error": null}
+{"instance_id": "2021-12-30#000332", "recommendations": [], "elapsed_seconds": 8.087605237960815e-06, "error": null}
+{"instance_id": "2021-12-30#000468", "recommendations": ["GRS470003013", "GRS245213004", "GRS495003006"], "elapsed_seconds": 1.0555504001677036, "error": null}
+{"instance_id": "2021-12-30#000505", "recommendations": ["GRS419003009", "GRS310003009", "GRS260333000"], "elapsed_seconds": 1.0511972177773714, "error": null}
+{"instance_id": "2021-12-30#000568", "recommendations": ["GRS015003007", "GRS003003035", "GRS346003007"], "elapsed_seconds": 1.043507730588317, "error": null}
+{"instance_id": "2021-12-30#000570", "recommendations": ["GRS323003012", "GRS015003007", "GRS434003000"], "elapsed_seconds": 1.0444790739566088, "error": null}
+{"instance_id": "2021-12-30#000579", "recommendations": ["GRS003003035", "GRS298343005"], "elapsed_seconds": 1.0379243083298206, "error": null}
+{"instance_id": "2021-12-30#000608", "recommendations": ["GRS281003004", "BE0974303357", "GRS015003007"], "elapsed_seconds": 1.0364573039114475, "error": null}
+{"instance_id": "2021-12-30#000645", "recommendations": ["GRS395363005", "GRS419003009", "GRS014003032"], "elapsed_seconds": 1.0431277453899384, "error": null}
+{"instance_id": "2021-12-30#000685", "recommendations": [], "elapsed_seconds": 6.979331374168396e-06, "error": null}
+{"instance_id": "2021-12-30#000712", "recommendations": ["GRS003003035", "GRS495003006", "GRS472003011"], "elapsed_seconds": 1.0646781884133816, "error": null}
+{"instance_id": "2021-12-30#000725", "recommendations": ["GRS419003009", "GRS260333000", "GRS434003000"], "elapsed_seconds": 1.0537605695426464, "error": null}
+{"instance_id": "2021-12-30#000747", "recommendations": ["GRS015003007", "GRS004013009", "GRS120003009"], "elapsed_seconds": 1.052577182650566, "error": null}
+{"instance_id": "2021-12-30#001098", "recommendations": ["GRS517003000", "GRS087003000", "GRS222213001"], "elapsed_seconds": 1.0520285125821829, "error": null}
+{"instance_id": "2021-12-30#001116", "recommendations": ["GRS003003035", "GRS426003000", "GRS015003007"], "elapsed_seconds": 1.0558289159089327, "error": null}
+{"instance_id": "2021-12-30#001127", "recommendations": ["GRS015003007", "GRS003003035", "GRS087003000"], "elapsed_seconds": 1.0472990572452545, "error": null}
+{"instance_id": "2021-12-30#001130", "recommendations": ["GRC5091217D9", "GRC4261213D5", "GRS003003035"], "elapsed_seconds": 1.053348382934928, "error": null}
+{"instance_id": "2021-12-30#001135", "recommendations": ["CY0109561015", "BE0974303357", "GRS096003009"], "elapsed_seconds": 1.229151625186205, "error": null}
+{"instance_id": "2021-12-30#001148", "recommendations": ["GRS281003004", "GRS397003005", "GRS314003005"], "elapsed_seconds": 1.0581489372998476, "error": null}
+{"instance_id": "2021-12-30#001156", "recommendations": ["GRS087003000", "GRS003003035", "GRS434003000"], "elapsed_seconds": 1.0634771306067705, "error": null}
+{"instance_id": "2021-12-30#001169", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0372013207525015, "error": null}
+{"instance_id": "2021-12-30#001220", "recommendations": ["GRS003003035", "GRS419003009", "GRS393503008"], "elapsed_seconds": 1.0627942122519016, "error": null}
+{"instance_id": "2021-12-30#001243", "recommendations": ["GRS434003000", "GRS015003007", "GRS003003035"], "elapsed_seconds": 1.0602080170065165, "error": null}
+{"instance_id": "2021-12-30#001292", "recommendations": ["GRS015003007", "GRS003003035", "GRS393503008"], "elapsed_seconds": 1.0731907486915588, "error": null}
+{"instance_id": "2021-12-30#001322", "recommendations": ["GRS004013009", "GRS343313003"], "elapsed_seconds": 1.048522137105465, "error": null}
+{"instance_id": "2021-12-30#001380", "recommendations": ["GRS495003006", "GRS419003009", "GRS281003004"], "elapsed_seconds": 1.056747144088149, "error": null}
+{"instance_id": "2021-12-30#001510", "recommendations": ["GRS087003000", "GRS015003007", "GRS343313003"], "elapsed_seconds": 1.0681430138647556, "error": null}
+{"instance_id": "2021-12-30#001676", "recommendations": ["GRS003003035", "GRS495003006", "GRS314003005"], "elapsed_seconds": 1.050870968028903, "error": null}
+{"instance_id": "2021-12-30#001711", "recommendations": ["GRS003003035", "GRS015003007", "CY0109232112"], "elapsed_seconds": 1.0650803670287132, "error": null}
+{"instance_id": "2021-12-30#001734", "recommendations": ["GRS434003000", "GRF000045002", "GRS518003009"], "elapsed_seconds": 1.0522423330694437, "error": null}
+{"instance_id": "2021-12-30#001764", "recommendations": ["GRS014003032", "GRS003003035"], "elapsed_seconds": 1.0487431287765503, "error": null}
+{"instance_id": "2021-12-30#001850", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0508383549749851, "error": null}
+{"instance_id": "2021-12-30#001872", "recommendations": ["GRS001003037", "GRS323003012", "CY0109232112"], "elapsed_seconds": 1.0429713129997253, "error": null}
+{"instance_id": "2021-12-16#000058", "recommendations": ["GRS323003012", "GRS014003032", "GRS419003009"], "elapsed_seconds": 1.1165375020354986, "error": null}
+{"instance_id": "2021-12-16#000150", "recommendations": ["GRS213213002", "GRS281003004", "GRS393503008"], "elapsed_seconds": 1.0484887193888426, "error": null}
+{"instance_id": "2021-12-16#000179", "recommendations": ["GRS014003032", "GRS003003035", "GRF000023009"], "elapsed_seconds": 1.040811276063323, "error": null}
+{"instance_id": "2021-12-16#000364", "recommendations": [], "elapsed_seconds": 7.992610335350037e-06, "error": null}
+{"instance_id": "2021-12-16#000574", "recommendations": [], "elapsed_seconds": 4.412606358528137e-06, "error": null}
+{"instance_id": "2021-12-16#000669", "recommendations": ["GRS419003009", "GRS014003032", "GRS015003007"], "elapsed_seconds": 1.050356812775135, "error": null}
+{"instance_id": "2021-12-16#000684", "recommendations": ["GRS145003000", "GRS003003035", "GRS426003000"], "elapsed_seconds": 1.0364162772893906, "error": null}
+{"instance_id": "2021-12-16#000759", "recommendations": ["GRS015003007", "GRS087003000", "CY0109232112"], "elapsed_seconds": 1.0389722008258104, "error": null}
+{"instance_id": "2021-12-16#000823", "recommendations": ["GRS260333000", "GRS419003009", "GRS495003006"], "elapsed_seconds": 1.039672078564763, "error": null}
+{"instance_id": "2021-12-16#000890", "recommendations": ["GRS260333000"], "elapsed_seconds": 1.0380402226001024, "error": null}
+{"instance_id": "2021-12-16#000913", "recommendations": ["GRS434003000", "GRS323003012"], "elapsed_seconds": 1.0381874907761812, "error": null}
+{"instance_id": "2021-12-16#000921", "recommendations": ["GRS426003000", "GRS419003009", "GRS004013009"], "elapsed_seconds": 1.0360139962285757, "error": null}
+{"instance_id": "2021-12-16#000941", "recommendations": ["GRS015003007", "GRS003003035", "GRS014003032"], "elapsed_seconds": 1.0349282808601856, "error": null}
+{"instance_id": "2021-12-16#000950", "recommendations": ["GRS343313003", "GRS498003003", "GRS474003001"], "elapsed_seconds": 1.0842136032879353, "error": null}
+{"instance_id": "2021-12-16#001090", "recommendations": ["GRS087003000", "GRS003003035", "GRS434003000"], "elapsed_seconds": 1.0362126249819994, "error": null}
+{"instance_id": "2021-12-16#001098", "recommendations": [], "elapsed_seconds": 7.914379239082336e-06, "error": null}
+{"instance_id": "2021-12-16#001164", "recommendations": ["GRS496003005", "GRS419003009", "GRS004013009"], "elapsed_seconds": 1.0568119455128908, "error": null}
+{"instance_id": "2021-12-16#001195", "recommendations": ["GRF000037009", "GRF000023009"], "elapsed_seconds": 1.1806999258697033, "error": null}
+{"instance_id": "2021-12-16#001213", "recommendations": ["GRS419003009", "GRS426003000", "GRS393503008"], "elapsed_seconds": 1.0348746962845325, "error": null}
+{"instance_id": "2021-12-16#001215", "recommendations": ["GRS003003035", "GRS323003012"], "elapsed_seconds": 1.0441826358437538, "error": null}
+{"instance_id": "2021-12-16#001265", "recommendations": ["GRS314003005", "GRS438003006", "GRS393503008"], "elapsed_seconds": 1.1605687197297812, "error": null}
+{"instance_id": "2021-12-16#001355", "recommendations": ["GRS298343005", "GRS260333000", "GRS395363005"], "elapsed_seconds": 1.0419570468366146, "error": null}
+{"instance_id": "2021-12-16#001428", "recommendations": ["GRS498003003"], "elapsed_seconds": 1.0367241706699133, "error": null}
+{"instance_id": "2021-12-16#001509", "recommendations": ["GRC4261213D5", "GRS323003012", "GRS003003035"], "elapsed_seconds": 1.0413665901869535, "error": null}
+{"instance_id": "2021-12-16#001549", "recommendations": ["GRS014003032", "GRS003003035", "GRS495003006"], "elapsed_seconds": 1.0515340063720942, "error": null}
+{"instance_id": "2021-12-16#001567", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0477321911603212, "error": null}
+{"instance_id": "2021-12-16#001569", "recommendations": ["GRS003003035", "GRS014003032", "GRS260333000"], "elapsed_seconds": 1.056845398619771, "error": null}
+{"instance_id": "2021-12-16#001583", "recommendations": ["GRC5211214B5", "GRS434003000", "GRC281121BD8"], "elapsed_seconds": 1.2320378944277763, "error": null}
+{"instance_id": "2021-12-16#001649", "recommendations": ["GRS498003003", "GRS245213004", "GRS522003003"], "elapsed_seconds": 1.0531027037650347, "error": null}
+{"instance_id": "2021-12-16#001653", "recommendations": ["GRS323003012", "GRS419003009"], "elapsed_seconds": 1.049238359555602, "error": null}
+{"instance_id": "2021-12-16#001682", "recommendations": ["GRS470003013", "BE0974303357", "GRS434003000"], "elapsed_seconds": 1.0518228337168694, "error": null}
+{"instance_id": "2021-12-16#001702", "recommendations": ["GRS015003007", "GRS003003035", "GRS434003000"], "elapsed_seconds": 1.0604236759245396, "error": null}
+{"instance_id": "2021-12-16#001769", "recommendations": ["GRS419003009", "GRS260333000", "GRS145003000"], "elapsed_seconds": 1.0510147381573915, "error": null}
+{"instance_id": "2021-12-02#000001", "recommendations": [], "elapsed_seconds": 8.801557123661041e-05, "error": null}
+{"instance_id": "2021-12-02#000109", "recommendations": ["GRS498003003", "GRS496003005", "GRS145003000"], "elapsed_seconds": 1.1367888394743204, "error": null}
+{"instance_id": "2021-12-02#000114", "recommendations": ["GRS343313003", "GRS003003035", "GRS015003007"], "elapsed_seconds": 1.0525629483163357, "error": null}
+{"instance_id": "2021-12-02#000125", "recommendations": ["GRS498003003"], "elapsed_seconds": 1.0362059976905584, "error": null}
+{"instance_id": "2021-12-02#000132", "recommendations": ["GRS419003009", "GRS495003006", "GRS015003007"], "elapsed_seconds": 1.0421759001910686, "error": null}
+{"instance_id": "2021-12-02#000178", "recommendations": ["GRC281121BD8", "GRS405003005", "GRC419120AD7"], "elapsed_seconds": 0.991121880710125, "error": null}
+{"instance_id": "2021-12-02#000202", "recommendations": ["GRS419003009", "BE0974303357", "GRS434003000"], "elapsed_seconds": 1.052461663261056, "error": null}
+{"instance_id": "2021-12-02#000271", "recommendations": ["GRS495003006", "GRS245213004", "GRS323003012"], "elapsed_seconds": 1.041327865794301, "error": null}
+{"instance_id": "2021-12-02#000275", "recommendations": [], "elapsed_seconds": 7.4803829193115234e-06, "error": null}
+{"instance_id": "2021-12-02#000340", "recommendations": ["GRS281003004", "GRS014003032", "GRS260333000"], "elapsed_seconds": 1.0424719452857971, "error": null}
+{"instance_id": "2021-12-02#000402", "recommendations": ["GRS419003009", "GRS434003000", "GRS495003006"], "elapsed_seconds": 1.0377333033829927, "error": null}
+{"instance_id": "2021-12-02#000408", "recommendations": ["GRS003003035", "GRS087003000", "GRS015003007"], "elapsed_seconds": 1.0448512081056833, "error": null}
+{"instance_id": "2021-12-02#000455", "recommendations": ["GRS015003007", "GRS393503008", "GRS434003000"], "elapsed_seconds": 1.0387130416929722, "error": null}
+{"instance_id": "2021-12-02#000478", "recommendations": ["GRS393503008"], "elapsed_seconds": 1.0341372601687908, "error": null}
+{"instance_id": "2021-12-02#000489", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0340301226824522, "error": null}
+{"instance_id": "2021-12-02#000502", "recommendations": ["GRS434003000", "GRS015003007", "GRS419003009"], "elapsed_seconds": 1.05213737860322, "error": null}
+{"instance_id": "2021-12-02#000561", "recommendations": ["GRS014003032", "GRS323003012", "GRS083003012"], "elapsed_seconds": 1.0421599131077528, "error": null}
+{"instance_id": "2021-12-02#000714", "recommendations": [], "elapsed_seconds": 7.640570402145386e-06, "error": null}
+{"instance_id": "2021-12-02#000782", "recommendations": ["GRS003003035"], "elapsed_seconds": 1.0372434258460999, "error": null}
+{"instance_id": "2021-12-02#000802", "recommendations": ["GRS403003007", "GRS426003000", "GRS434003000"], "elapsed_seconds": 1.0429498590528965, "error": null}
+{"instance_id": "2021-12-02#000818", "recommendations": ["GRF000084001"], "elapsed_seconds": 1.1838638614863157, "error": null}
+{"instance_id": "2021-12-02#000859", "recommendations": ["GRF000037009", "GRS419003009", "GRS003003035"], "elapsed_seconds": 1.1828040648251772, "error": null}
+{"instance_id": "2021-12-02#000874", "recommendations": ["GRS003003035", "GRS426003000", "GRS419003009"], "elapsed_seconds": 1.0362336672842503, "error": null}
+{"instance_id": "2021-12-02#000941", "recommendations": ["GRS496003005", "GRS145003000", "GRS191213008"], "elapsed_seconds": 1.0328633431345224, "error": null}
+{"instance_id": "2021-12-02#000958", "recommendations": ["GRS298343005", "GRS434003000", "GRS145003000"], "elapsed_seconds": 1.04694252461195, "error": null}
+{"instance_id": "2021-12-02#001007", "recommendations": ["GRS426003000", "GRS001003037", "GRS372003004"], "elapsed_seconds": 1.047109067440033, "error": null}
+{"instance_id": "2021-12-02#001465", "recommendations": ["GRS419003009", "GRS518003009", "GRS323003012"], "elapsed_seconds": 1.0453512072563171, "error": null}
+{"instance_id": "2021-12-02#001536", "recommendations": ["GRS165063009", "GRS239003007", "GRS003003035"], "elapsed_seconds": 1.0591292791068554, "error": null}
+{"instance_id": "2021-12-02#001554", "recommendations": ["GRS003003035", "GRS323003012"], "elapsed_seconds": 1.0393403079360723, "error": null}
+{"instance_id": "2021-12-02#001584", "recommendations": ["GRS191213008", "GRS434003000", "GRS323003012"], "elapsed_seconds": 1.0526910498738289, "error": null}
+{"instance_id": "2021-12-02#001646", "recommendations": [], "elapsed_seconds": 8.411705493927002e-06, "error": null}
+{"instance_id": "2021-12-02#001659", "recommendations": ["GRS096003009", "GRS402003008", "GRS204003008"], "elapsed_seconds": 1.0595074817538261, "error": null}
+{"instance_id": "2021-12-02#001703", "recommendations": ["GRS015003007", "GRS003003035", "GRS323003012"], "elapsed_seconds": 1.0515472050756216, "error": null}
+{"instance_id": "2021-12-02#001904", "recommendations": ["GRS003003035", "GRS323003012"], "elapsed_seconds": 1.0502818897366524, "error": null}
+{"instance_id": "2021-12-02#001975", "recommendations": ["GRS245213004", "GRS495003006", "GRS003003035"], "elapsed_seconds": 1.0602219980210066, "error": null}
+{"instance_id": "2021-12-02#002110", "recommendations": ["GRS191213008", "GRS393503008", "GRS496003005"], "elapsed_seconds": 1.0774467289447784, "error": null}
+{"instance_id": "2021-12-02#002150", "recommendations": ["GRS434003000", "GRS260333000", "GRS015003007"], "elapsed_seconds": 1.0492237079888582, "error": null}
+{"instance_id": "2021-12-02#002189", "recommendations": ["GRS003003035", "GRS014003032", "GRS015003007"], "elapsed_seconds": 1.0494120195508003, "error": null}
+{"instance_id": "2021-12-02#002258", "recommendations": ["GRS003003035", "BE0974303357", "GRS015003007"], "elapsed_seconds": 1.0779675859957933, "error": null}
+{"instance_id": "2021-12-02#002287", "recommendations": [], "elapsed_seconds": 7.925555109977722e-06, "error": null}
+{"instance_id": "2021-12-02#002292", "recommendations": ["GRS412503005", "GRS432003028"], "elapsed_seconds": 1.0521707329899073, "error": null}
+{"instance_id": "2021-12-02#002308", "recommendations": ["GRS343313003", "GRS087003000", "GRS323003012"], "elapsed_seconds": 1.0572648346424103, "error": null}
+{"instance_id": "2021-12-02#002357", "recommendations": ["GRS434003000", "GRS003003035", "GRS323003012"], "elapsed_seconds": 1.104819068685174, "error": null}

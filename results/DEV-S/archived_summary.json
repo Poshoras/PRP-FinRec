@@ -1,0 +1,24 @@
+{
+  "split": "DEV-S",
+  "metrics": {
+    "n": 100,
+    "valid": 100,
+    "valid_rate": 1.0,
+    "pref@3": 0.83,
+    "pref_se": 0.037563279941985904,
+    "prof@3": 0.86,
+    "prof_se": 0.03469870314579494,
+    "comb@3": 0.71,
+    "comb_se": 0.04537620521815371,
+    "invalid_or_missing": 0,
+    "reported_errors": 0,
+    "timing": {
+      "timed_instances": 100,
+      "total_seconds": 246.73924190923572,
+      "mean_seconds": 2.467392419092357,
+      "p50_seconds": 2.20588296931237,
+      "p95_seconds": 3.3269267028197644,
+      "max_seconds": 18.77161386422813
+    }
+  }
+}

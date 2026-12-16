@@ -1,0 +1,12 @@
+{
+  "dataset": "FAR-Trans",
+  "dataset_doi": "10.5525/gla.researchdata.1658",
+  "evaluation": "strict_hit_at_3",
+  "manifest": "harness_artifacts/manifest_dev.jsonl.gz",
+  "splits": {
+    "DEV-S": {"n": 100, "predictions": "results/DEV-S/predictions.jsonl", "pref_at_3": 0.83, "prof_at_3": 0.86, "comb_at_3": 0.71},
+    "DEV-M": {"n": 400, "predictions": "results/DEV-M/predictions.jsonl", "pref_at_3": 0.7175, "prof_at_3": 0.8175, "comb_at_3": 0.5525}
+  },
+  "final_evaluated": false,
+  "exact_model_level_reproduction_verified": false
+}

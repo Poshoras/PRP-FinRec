@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prp-finrec"
+version = "0.1.0"
+description = "Frozen FAR-Trans DEV result reconstruction and strict evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+include = ["prp_finrec*"]
